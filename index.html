@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Image Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+    <h1>Beautiful Image Gallery</h1>
+</header>
+
+    <!-- Gallery Section -->
+<section class="gallery">
+    <div class="gallery-item"><img src="https://picsum.photos/id/1015/400/300" alt="Gallery 1"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1025/400/300" alt="Gallery 2"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1035/400/300" alt="Gallery 3"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1045/400/300" alt="Gallery 4"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1055/400/300" alt="Gallery 5"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1065/400/300" alt="Gallery 6"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1075/400/300" alt="Gallery 7"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1035/400/300" alt="Gallery 8"></div>
+    <div class="gallery-item"><img src="https://picsum.photos/id/1015/400/300" alt="Gallery 9"></div>
+</section>
+
+    <!-- Lightbox / Popup -->
+<div class="lightbox" id="lightbox">
+    <span class="close" id="close">&times;</span>
+    <img class="lightbox-img" id="lightbox-img" src="" alt="Expanded View" />
+    <div class="controls">
+        <button id="prev">&#10094;</button>
+        <button id="next">&#10095;</button>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
